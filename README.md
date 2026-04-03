@@ -1,8 +1,5 @@
 # Day 07: KeyboardOscilloscope 🎹⚡
 
-Final project of Week 1 for Buildcored Orcas. This project turns your keyboard into a polyphonic synthesizer with real-time waveform visualization.
-
-## Overview
 Every keypress generates a pure sine wave at a specific musical frequency. When multiple keys are held, the program performs **superposition** — adding the sine waves together to create a complex chord. The white line on the oscilloscope represents the actual signal being sent to your speakers.
 
 ## Features
